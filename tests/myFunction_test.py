@@ -1,7 +1,7 @@
 import unittest
-from .context import src
+import src.myFunction as functions
 
 class SumTest(unittest.TestCase):
     def test_Sum(self):
-        self.assertEqual(src.Sum(1, 1), 2)
-        self.assertTrue(src.Sum(1, 2) == 3)
+        self.assertEqual(functions.Sum(1, 1), 2)
+        self.assertTrue(functions.Sum(1, 2) == 3)
